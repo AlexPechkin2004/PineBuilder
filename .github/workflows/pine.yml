@@ -13,7 +13,7 @@ jobs:
         with:
           repository: canyie/pine
           ref: 3f45292b7dc00ae547280b586fd03fff3e894313
-          fetch-depth: 0
+          submodules: true
 
       - uses: actions/setup-java@v4
         with:
